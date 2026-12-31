@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keven Padilla — R&amp;B · Latin · Pop | NYC</title>
+  <meta
+    name="description"
+    content="Official portfolio of Keven Padilla — Dominican-born, New York City-based R&B, Latin, and Pop artist. Watch live performances including 'Mami' at Radio City Music Hall."
+  />
+  <meta property="og:title" content="Keven Padilla — R&B · Latin · Pop" />
+  <meta
+    property="og:description"
+    content="From the Dominican Republic to New York City. Watch featured live performances and connect with Keven Padilla."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#090808" />
+
+  <!-- Editorial Typography: Syne (Display), Instrument Serif (Editorial Italic), Plus Jakarta Sans (Body), Space Mono (Metadata) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle editorial film grain & scroll progress line -->
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#hero" class="brand" aria-label="Keven Padilla Home">
+        <span class="brand-monogram" aria-hidden="true">KP</span>
+        <span class="brand-name">Keven Padilla</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#performances" class="nav-link">Performances</a>
+        <a href="#connect" class="nav-link">Connect</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#performances" class="btn-pill-sm">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span>Watch Live</span>
+        </a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Navigation -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <span class="micro-label">Navigation</span>
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <a href="#hero" class="mobile-nav-link">Home</a>
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#performances" class="mobile-nav-link">Performances</a>
+        <a href="#connect" class="mobile-nav-link">Connect</a>
+      </nav>
+      <div class="mobile-menu-footer">
+        <span class="micro-label">Official Channels</span>
+        <div class="mobile-socials">
+          <a href="https://www.youtube.com/@kevtalks8506" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+          <a href="https://www.instagram.com/ksap_kp/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- =========================================================
+         1. HERO SECTION
+         ========================================================= -->
+    <section class="hero" id="hero">
+      <div class="hero-media" aria-hidden="true">
+        <!-- Tip: Replace assets/hero-stage.jpg with your own press photo anytime -->
+        <img
+          src="assets/hero-stage.jpg"
+          alt=""
+          class="hero-bg-img"
+          id="heroBgImg"
+          fetchpriority="high"
+        />
+        <div class="hero-vignette"></div>
+        <div class="hero-ambient-glow"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-eyebrow hero-enter" style="--delay: 0.08s">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>Santo Domingo &rarr; New York City</span>
+          <span class="eyebrow-sep" aria-hidden="true">/</span>
+          <span>R&amp;B · Latin · Pop</span>
+        </div>
+
+        <h1 class="hero-title" aria-label="Keven Padilla">
+          <span class="title-line"><span class="title-word hero-enter" style="--delay: 0.16s">Keven</span></span>
+          <span class="title-line"><span class="title-word title-word--accent hero-enter" style="--delay: 0.28s">Padilla</span></span>
+        </h1>
+
+        <p class="hero-tagline hero-enter" style="--delay: 0.42s">
+          Dominican warmth meets New York midnight — <em>soulful R&amp;B, Latin rhythm, and modern pop</em> crafted for the spotlight.
+        </p>
+
+        <div class="hero-cta-group hero-enter" style="--delay: 0.54s">
+          <a href="#performances" class="btn-primary magnetic">
+            <span>Watch Performances</span>
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a href="#about" class="btn-ghost">
+            <span>The Story</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-bottom-bar hero-enter" style="--delay: 0.68s">
+        <div class="container hero-bottom-inner">
+          <div class="hero-coords">
+            <span class="micro-label">18.4861° N &middot; 40.7128° N</span>
+            <span class="coords-sub">DR Roots · NYC Stage</span>
+          </div>
+
+          <a href="#stages" class="scroll-cue" aria-label="Scroll to venues">
+            <span class="scroll-cue-text">Scroll</span>
+            <span class="scroll-cue-line" aria-hidden="true"></span>
+          </a>
+
+          <div class="hero-quick-socials">
+            <a
+              href="https://www.youtube.com/@kevtalks8506"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+              aria-label="Keven Padilla on YouTube"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+              <span>YouTube</span>
+            </a>
+            <a
+              href="https://www.instagram.com/ksap_kp/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-chip"
+              aria-label="Keven Padilla on Instagram"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" />
+                <circle cx="12" cy="12" r="4.2" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+              <span>Instagram</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. PERFORMANCE VENUE MARQUEE
+         To add or edit venues, update the VENUES list in script.js
+         ========================================================= -->
+    <section class="marquee-section" id="stages" aria-label="Past and Upcoming Performance Venues">
+      <div class="marquee-header container">
+        <span class="micro-label">Stages &amp; Live Credits</span>
+        <span class="marquee-hint">Hover to pause</span>
+      </div>
+
+      <div class="marquee-viewport" role="region" aria-label="Scrolling list of performance venues">
+        <div class="marquee-track" id="venueMarqueeTrack">
+          <!-- Populated seamlessly by script.js (fallback items below if JS is disabled) -->
+          <div class="marquee-group">
+            <span class="venue-item venue-item--featured">
+              <span class="venue-name">Radio City Music Hall</span>
+              <span class="venue-tag">NYC</span>
+            </span>
+            <span class="venue-sep" aria-hidden="true">✦</span>
+            <span class="venue-item venue-item--placeholder">
+              <span class="venue-name">Next Stage · Coming Soon</span>
+              <span class="venue-tag">TBD</span>
+            </span>
+            <span class="venue-sep" aria-hidden="true">✦</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. ABOUT SECTION
+         ========================================================= -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <!-- Editorial Visual Column -->
+          <div class="about-visual-col" data-reveal="fade-up">
+            <div class="portrait-frame">
+              <!-- Tip: Replace assets/studio-nyc.jpg with your own press portrait anytime -->
+              <img
+                src="assets/studio-nyc.jpg"
+                alt="Warm New York City recording studio overlooking twilight skyline"
+                class="portrait-img"
+                id="aboutParallaxImg"
+                loading="lazy"
+              />
+              <div class="portrait-overlay"></div>
+              <div class="portrait-badge">
+                <span class="micro-label">NYC Studio Sessions</span>
+              </div>
+            </div>
+
+            <div class="origin-float-card" data-reveal="fade-up" data-delay="180">
+              <div class="origin-route">
+                <span class="origin-code">DR</span>
+                <span class="origin-dash" aria-hidden="true"></span>
+                <span class="origin-code origin-code--gold">NYC</span>
+              </div>
+              <p class="origin-caption">Bilingual storytelling &amp; velvet R&amp;B melodies born between two worlds.</p>
+            </div>
+          </div>
+
+          <!-- Editorial Story Column -->
+          <div class="about-copy-col">
+            <div class="section-index" data-reveal="fade-up">
+              <span class="index-num">01</span>
+              <span class="index-line" aria-hidden="true"></span>
+              <span class="micro-label">About the Artist</span>
+            </div>
+
+            <h2 class="section-heading" data-reveal="fade-up" data-delay="80">
+              From the Dominican Republic to the <em>Lights of New York</em>.
+            </h2>
+
+            <div class="about-prose" data-reveal="fade-up" data-delay="160">
+              <p>
+                Born in the Dominican Republic and now carving his lane in the heart of New York City,
+                <strong>Keven Padilla</strong> brings together the emotional heat of Latin music, the smooth
+                intimacy of late-night R&amp;B, and the undeniable hook of modern pop.
+              </p>
+              <p>
+                Moving effortlessly between Spanish and English, his voice carries both Caribbean warmth and
+                the restless ambition of NYC — a presence that has already carried him onto iconic stages like
+                <strong>Radio City Music Hall</strong>. Every record and live performance is built to make a
+                packed room feel like an intimate conversation.
+              </p>
+            </div>
+
+            <div class="pillars-grid" data-reveal="fade-up" data-delay="240">
+              <div class="pillar-card">
+                <span class="micro-label">Origin</span>
+                <strong class="pillar-value">Dominican Republic</strong>
+              </div>
+              <div class="pillar-card">
+                <span class="micro-label">Based In</span>
+                <strong class="pillar-value">New York City</strong>
+              </div>
+              <div class="pillar-card">
+                <span class="micro-label">Sound</span>
+                <strong class="pillar-value">R&amp;B · Latin · Pop</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. FEATURED PERFORMANCES / VIDEO GALLERY
+         ========================================================= -->
+    <section class="section performances-section" id="performances">
+      <div class="section-ambient-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="performances-header">
+          <div>
+            <div class="section-index" data-reveal="fade-up">
+              <span class="index-num">02</span>
+              <span class="index-line" aria-hidden="true"></span>
+              <span class="micro-label">Live &amp; Visuals</span>
+            </div>
+            <h2 class="section-heading" data-reveal="fade-up" data-delay="80">
+              Featured <em>Performances</em>
+            </h2>
+          </div>
+
+          <a
+            href="https://www.youtube.com/@kevtalks8506"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="channel-link"
+            data-reveal="fade-up"
+            data-delay="140"
+          >
+            <span>More on YouTube</span>
+            <span class="channel-handle">@kevtalks8506 ↗</span>
+          </a>
+        </div>
+
+        <!-- Video Showcase Grid -->
+        <div class="video-showcase">
+          <!-- FEATURED VIDEO 1: Performing "Mami" at Radio City Music Hall -->
+          <article class="video-card video-card--lead" data-reveal="fade-up" data-delay="120">
+            <div
+              class="video-stage"
+              data-youtube-id="JUK9XoUIlhA"
+              data-video-title='Keven Padilla performing "Mami" at Radio City Music Hall'
+            >
+              <img
+                src="https://img.youtube.com/vi/JUK9XoUIlhA/maxresdefault.jpg"
+                data-fallback="https://img.youtube.com/vi/JUK9XoUIlhA/hqdefault.jpg"
+                alt='Thumbnail of Keven Padilla performing "Mami" at Radio City Music Hall'
+                class="video-thumb"
+                loading="lazy"
+              />
+              <div class="video-scrim"></div>
+              <div class="video-top-badges">
+                <span class="badge-gold">Headline Stage</span>
+                <span class="badge-dark">Radio City Music Hall</span>
+              </div>
+              <button
+                class="play-trigger magnetic"
+                type="button"
+                aria-label='Play Performing "Mami" at Radio City Music Hall'
+              >
+                <span class="play-ring" aria-hidden="true"></span>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M8 5.14v14l11-7-11-7z" />
+                </svg>
+              </button>
+              <span class="video-click-hint">Click to play inline</span>
+            </div>
+
+            <div class="video-meta">
+              <div class="video-meta-main">
+                <span class="micro-label">01 / Live Performance</span>
+                <h3 class="video-title">Performing <em>&ldquo;Mami&rdquo;</em> at Radio City Music Hall</h3>
+                <p class="video-desc">
+                  Live on the legendary New York stage — blending smooth Latin melodies and R&amp;B groove under the golden arches of Radio City.
+                </p>
+              </div>
+              <div class="video-meta-actions">
+                <a
+                  href="https://www.youtube.com/watch?v=JUK9XoUIlhA"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="watch-ext-link"
+                >
+                  <span>Watch on YouTube</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Lower Asymmetric Split: Featured Video 2 + Editorial Channel Card -->
+          <div class="video-secondary-grid">
+            <!-- FEATURED VIDEO 2 -->
+            <article class="video-card" data-reveal="fade-up" data-delay="180">
+              <div
+                class="video-stage"
+                data-youtube-id="n2CdxAL3TsI"
+                data-video-title="Keven Padilla — Featured Performance"
+              >
+                <img
+                  src="https://img.youtube.com/vi/n2CdxAL3TsI/maxresdefault.jpg"
+                  data-fallback="https://img.youtube.com/vi/n2CdxAL3TsI/hqdefault.jpg"
+                  alt="Thumbnail of Keven Padilla featured performance video"
+                  class="video-thumb"
+                  loading="lazy"
+                />
+                <div class="video-scrim"></div>
+                <div class="video-top-badges">
+                  <span class="badge-dark">Featured Visual</span>
+                </div>
+                <button
+                  class="play-trigger magnetic"
+                  type="button"
+                  aria-label="Play Featured Performance Video"
+                >
+                  <span class="play-ring" aria-hidden="true"></span>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v14l11-7-11-7z" />
+                  </svg>
+                </button>
+                <span class="video-click-hint">Click to play inline</span>
+              </div>
+
+              <div class="video-meta video-meta--compact">
+                <div class="video-meta-main">
+                  <span class="micro-label">02 / Featured Performance</span>
+                  <h3 class="video-title">Featured Session &amp; Live Showcase</h3>
+                  <p class="video-desc">
+                    An intimate look at Keven&rsquo;s vocal presence, bilingual phrasing, and signature R&amp;B-pop energy.
+                  </p>
+                </div>
+                <div class="video-meta-actions">
+                  <a
+                    href="https://www.youtube.com/watch?v=n2CdxAL3TsI"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="watch-ext-link"
+                  >
+                    <span>Watch on YouTube</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Editorial Companion Card: Follow / Upcoming Drops -->
+            <aside class="spotlight-aside" data-reveal="fade-up" data-delay="260">
+              <div class="spotlight-aside-top">
+                <span class="micro-label">On Deck · NYC</span>
+                <h3 class="aside-heading">More Music &amp; <em>Live Moments</em></h3>
+                <p class="aside-copy">
+                  Subscribe on YouTube for full live sets, rehearsals, and new releases — and follow on Instagram for
+                  upcoming New York show announcements.
+                </p>
+              </div>
+
+              <div class="aside-links">
+                <a
+                  href="https://www.youtube.com/@kevtalks8506"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="aside-row-link"
+                >
+                  <span class="aside-row-title">YouTube Channel</span>
+                  <span class="aside-row-handle">@kevtalks8506 ↗</span>
+                </a>
+                <a
+                  href="https://www.instagram.com/ksap_kp/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="aside-row-link"
+                >
+                  <span class="aside-row-title">Instagram Updates</span>
+                  <span class="aside-row-handle">@ksap_kp ↗</span>
+                </a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       5. SOCIALS & CONTACT FOOTER
+       ========================================================= -->
+  <footer class="site-footer" id="connect">
+    <div class="container">
+      <div class="footer-hero">
+        <div class="section-index" data-reveal="fade-up">
+          <span class="index-num">03</span>
+          <span class="index-line" aria-hidden="true"></span>
+          <span class="micro-label">Connect &amp; Bookings</span>
+        </div>
+
+        <h2 class="footer-headline" data-reveal="fade-up" data-delay="80">
+          Stay in the <em>Spotlight</em>.
+        </h2>
+
+        <p class="footer-subcopy" data-reveal="fade-up" data-delay="140">
+          For live bookings, collaborations, press, or to follow the journey from Santo Domingo to New York City — reach out directly on Instagram or subscribe on YouTube.
+        </p>
+      </div>
+
+      <div class="social-cards-grid" data-reveal="fade-up" data-delay="200">
+        <a
+          href="https://www.youtube.com/@kevtalks8506"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-dest-card"
+        >
+          <div class="social-dest-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+            </svg>
+          </div>
+          <div class="social-dest-body">
+            <span class="micro-label">Watch &amp; Subscribe</span>
+            <h3 class="social-dest-name">YouTube</h3>
+            <span class="social-dest-handle">@kevtalks8506</span>
+          </div>
+          <span class="social-dest-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a
+          href="https://www.instagram.com/ksap_kp/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-dest-card"
+        >
+          <div class="social-dest-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" />
+              <circle cx="12" cy="12" r="4.2" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+            </svg>
+          </div>
+          <div class="social-dest-body">
+            <span class="micro-label">Follow &amp; Direct Inquiries</span>
+            <h3 class="social-dest-name">Instagram</h3>
+            <span class="social-dest-handle">@ksap_kp</span>
+          </div>
+          <span class="social-dest-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-legal">
+          &copy; <span id="currentYear">2026</span> Keven Padilla &middot; Dominican Republic / New York City
+        </p>
+        <a href="#hero" class="back-to-top">
+          <span>Back to Top</span>
+          <span aria-hidden="true">↑</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
